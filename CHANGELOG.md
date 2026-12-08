@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.1.6] - 2026-12-08
+
 ### Changed
 
 - Cover: the official logo of ENTSO-E (with its trademark notice)
@@ -61,7 +63,8 @@ the notes of the version's GitHub Release.
 - `THIRD_PARTY_NOTICES.md` crediting JaccoR/hass-entso-e (Apache-2.0),
   shipped in the image with `LICENSE`.
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-entsoe/compare/v0.1.5...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-entsoe/compare/v0.1.6...HEAD
+[0.1.6]: https://github.com/LM1LC3N7/gladys-entsoe/compare/v0.1.5...v0.1.6
 [0.1.5]: https://github.com/LM1LC3N7/gladys-entsoe/compare/v0.1.4...v0.1.5
 [0.1.4]: https://github.com/LM1LC3N7/gladys-entsoe/compare/v0.1.3...v0.1.4
 [0.1.3]: https://github.com/LM1LC3N7/gladys-entsoe/compare/v0.1.2...v0.1.3
