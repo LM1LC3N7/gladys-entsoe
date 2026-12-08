@@ -136,6 +136,7 @@
   cap, the linear parse and the A44 rules (missing positions, overlapping
   series) would have to be ours anyway; their code was not reviewed. The XML
   is read by our own bounded, linear scanner.
+- 2026-12-08 — Logo: permitted; https://www.entsoe.eu header logo https://www.entsoe.eu/assets/logo/tagline.svg (alt ENTSO-E logo); the disclaimer https://www.entsoe.eu/about/legal-and-regulatory/disclaimer has only a general content/images clause, no logo or trademark clause; holder read in the footer: © ENTSO-E.
 
 ## Ideas
 

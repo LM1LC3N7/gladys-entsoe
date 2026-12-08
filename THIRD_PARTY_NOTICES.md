@@ -33,3 +33,5 @@ Ported to JavaScript, and changed (Apache-2.0, section 4 b):
 
 None of the code is copied verbatim; no test dataset of the project is
 included.
+
+ENTSO-E and its logo are trademarks of ENTSO-E. This integration is unofficial and is not affiliated with, endorsed or sponsored by ENTSO-E.

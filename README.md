@@ -85,3 +85,5 @@ the multi-arch image to GHCR and publishes the GitHub Release.
 Apache-2.0 (`LICENSE`), like the ported hass-entso-e logic, whose notice is
 in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) (both shipped in the
 Docker image).
+
+ENTSO-E and its logo are trademarks of ENTSO-E. This integration is unofficial and is not affiliated with, endorsed or sponsored by ENTSO-E.

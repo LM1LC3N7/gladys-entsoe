@@ -127,3 +127,5 @@ beyond 256 KB.
 
 The parsing logic is ported from
 [JaccoR/hass-entso-e](https://github.com/JaccoR/hass-entso-e) (Apache-2.0).
+
+ENTSO-E and its logo are trademarks of ENTSO-E. This integration is unofficial and is not affiliated with, endorsed or sponsored by ENTSO-E.

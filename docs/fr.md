@@ -138,3 +138,5 @@ et linéaire, et refusée au-delà de 256 Ko.
 
 La logique de lecture est reprise de
 [JaccoR/hass-entso-e](https://github.com/JaccoR/hass-entso-e) (Apache-2.0).
+
+ENTSO-E et son logo sont des marques d'ENTSO-E. Cette intégration est non officielle, sans lien avec ENTSO-E ni approuvée par ENTSO-E.
