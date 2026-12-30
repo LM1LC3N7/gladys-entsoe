@@ -4,8 +4,10 @@
 // them ever holds the security token.
 // -----------------------------------------------------------------------------
 
+import { dateFormatter } from './dateFormatter.js';
+
 const at = (t, timezone) =>
-  new Intl.DateTimeFormat('en-GB', {
+  dateFormatter('en-GB', {
     timeZone: timezone,
     hour: '2-digit',
     minute: '2-digit',
